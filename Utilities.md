@@ -1,1 +1,1 @@
-iOS logger
+[iOS Logger](https://github.com/KontinuaFoundation/readers/wiki/Logger)
